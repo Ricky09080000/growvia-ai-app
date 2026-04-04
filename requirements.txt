@@ -9,27 +9,3 @@ anthropic
 plotly
 pandas
 python-dotenv
-```
-
----
-
-### 1-2: .gitignore を作成
-
-プロジェクトフォルダ（`growvia_ai_search_app`）に `.gitignore` ファイルを新規作成：
-```
-.env
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-venvcd/
-venvenv/
-env/
-.vscode/
-*.log
-chroma_db/
-conversations/
-reports/
-.streamlit/secrets.toml
