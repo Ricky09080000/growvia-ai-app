@@ -20,7 +20,7 @@ llm = ChatAnthropic(
 
 # Embeddingモデルの初期化
 embeddings = GoogleGenerativeAIEmbeddings(
-    model="models/embedding-001",
+    model="models/text-embedding-004",  # ← ここを変更
     google_api_key=os.getenv("GOOGLE_API_KEY")
 )
 
